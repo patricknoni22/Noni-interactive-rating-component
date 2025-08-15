@@ -1,0 +1,121 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: hsl(216, 12%, 8%);
+}
+
+p {
+    color: hsl(217, 12%, 63%);
+}
+
+h2 {
+    color: hsl(0, 100%, 100%);
+}
+
+.main {
+    width: 360px;
+    background-color: #252d37;
+    margin: 4rem auto;
+    padding: 20px;
+    border-radius: 20px;
+    display: block;
+}
+
+.thank-you {
+    display: none;
+    width: 360px;
+    background-color: #252d37;
+    margin: 4rem auto;
+    padding: 20px;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.thank-par{
+    background-color: rgba(145, 155, 167, 0.2);
+    margin-left: 90px;
+    color: hsl(25, 97%, 53%);
+    padding: 5px;
+    margin: 20px 70px;
+    border-radius: 17px;
+}
+
+
+.par1 {
+    margin: 10px;
+    padding: 10px;
+}
+
+.img1 {
+    border-radius: 50%;
+    background-color: #252d37;
+
+}
+
+.btns {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+
+}
+
+.btns button {
+    border-radius: 50%;
+    padding: 6.5%;
+    border: none;
+    background-color: rgb(65, 69, 75);
+    color: #fff;
+
+}
+
+.btn {
+    padding: 10px;
+    margin: 15px auto;
+    margin-left: 10px;
+    width: 90%;
+    border-radius: 12px;
+    border: none;
+    background-color: hsl(25, 97%, 53%);
+
+}
+
+.btns button:hover {
+    background-color: hsl(25, 97%, 53%);
+    color: black;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #ffffff;
+    cursor: pointer;
+}
+
+.attribution {
+    font-size: 12px;
+    text-align: center;
+    color: #fff;
+}
+
+.attribution a {
+    color: hsl(228, 45%, 44%);
+}
+@media (max-width:500px) {
+    .main {
+            width: 330px;
+            
+        }
+    
+        .thank-you {
+           
+            width: 330px;
+
+            
+        }
+                .thank-par {
+                    padding: 12px;
+                }
+}
